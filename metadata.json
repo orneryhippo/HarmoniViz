@@ -1,0 +1,7 @@
+{
+  "name": "HarmoniViz - AI Music Theory Explorer",
+  "description": "A comprehensive music theory visualizer that generates interactive scale and chord diagrams, AI-powered theory assistance, and high-fidelity musical concept art.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
